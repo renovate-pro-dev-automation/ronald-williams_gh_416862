@@ -1,16 +1,6 @@
 {
-"dependencyDashboard": true,
-"prHourlyLimit": 0,
-"packageRules": [
-    {
-      "matchPackageNames": ["renovate", "nanoid"],
-      "allowedVersions": "<=5.0.7",
-      "dependencyDashboardApproval": false
-    },
-    {
-      "matchPackageNames": ["renovate", "husky"],
-      "allowedVersions": "<=9.0.11",
-      "dependencyDashboardApproval": false
-    }
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "github>mend-automation-does-not-exist/renovate-config-missing"
   ]
 }
